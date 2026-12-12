@@ -1,0 +1,441 @@
+{
+ "at": "2026-12-12T03:40:54Z",
+ "ok": 38,
+ "total": 62,
+ "hosts": {
+  "penncapital-star.com": {
+   "ok": true,
+   "got": 100,
+   "new": 22,
+   "kept": 82,
+   "err": ""
+  },
+  "triblive.com": {
+   "ok": true,
+   "got": 25,
+   "new": 25,
+   "kept": 838,
+   "err": ""
+  },
+  "whyy.org": {
+   "ok": true,
+   "got": 20,
+   "new": 8,
+   "kept": 159,
+   "err": ""
+  },
+  "witf.org": {
+   "ok": true,
+   "got": 50,
+   "new": 3,
+   "kept": 64,
+   "err": ""
+  },
+  "levittownnow.com": {
+   "ok": true,
+   "got": 7,
+   "new": 3,
+   "kept": 55,
+   "err": ""
+  },
+  "6abc.com": {
+   "ok": true,
+   "got": 20,
+   "new": 17,
+   "kept": 421,
+   "err": ""
+  },
+  "wesb.com": {
+   "ok": true,
+   "got": 10,
+   "new": 5,
+   "kept": 73,
+   "err": ""
+  },
+  "fultoncountynews.com": {
+   "ok": true,
+   "got": 10,
+   "new": 1,
+   "kept": 21,
+   "err": ""
+  },
+  "nbcphiladelphia.com": {
+   "ok": true,
+   "got": 52,
+   "new": 22,
+   "kept": 316,
+   "err": ""
+  },
+  "wnep.com": {
+   "ok": true,
+   "got": 40,
+   "new": 14,
+   "kept": 156,
+   "err": ""
+  },
+  "timesobserver.com": {
+   "ok": true,
+   "got": 10,
+   "new": 1,
+   "kept": 138,
+   "err": ""
+  },
+  "mychesco.com": {
+   "ok": true,
+   "got": 30,
+   "new": 7,
+   "kept": 301,
+   "err": ""
+  },
+  "lockhaven.com": {
+   "ok": true,
+   "got": 10,
+   "new": 2,
+   "kept": 161,
+   "err": ""
+  },
+  "northpennnow.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 158,
+   "err": ""
+  },
+  "butlerradio.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 153,
+   "err": ""
+  },
+  "lewistownsentinel.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 205,
+   "err": ""
+  },
+  "gantnews.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 190,
+   "err": ""
+  },
+  "yourdailylocal.com": {
+   "ok": true,
+   "got": 10,
+   "new": 8,
+   "kept": 86,
+   "err": ""
+  },
+  "heraldstandard.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 216,
+   "err": ""
+  },
+  "beavercountian.com": {
+   "ok": true,
+   "got": 50,
+   "new": 32,
+   "kept": 18,
+   "err": ""
+  },
+  "connectradio.fm": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 199,
+   "err": ""
+  },
+  "spotlightpa.org": {
+   "ok": true,
+   "got": 50,
+   "new": 20,
+   "kept": 31,
+   "err": ""
+  },
+  "abc27.com": {
+   "ok": true,
+   "got": 50,
+   "new": 32,
+   "kept": 513,
+   "err": ""
+  },
+  "altoonamirror.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 287,
+   "err": ""
+  },
+  "pennlive.com": {
+   "ok": true,
+   "got": 50,
+   "new": 50,
+   "kept": 1519,
+   "err": ""
+  },
+  "2822news.com": {
+   "ok": true,
+   "got": 50,
+   "new": 17,
+   "kept": 254,
+   "err": ""
+  },
+  "sungazette.com": {
+   "ok": true,
+   "got": 10,
+   "new": 3,
+   "kept": 189,
+   "err": ""
+  },
+  "lehighvalleylive.com": {
+   "ok": true,
+   "got": 50,
+   "new": 50,
+   "kept": 1240,
+   "err": ""
+  },
+  "statecollege.com": {
+   "ok": true,
+   "got": 10,
+   "new": 6,
+   "kept": 102,
+   "err": ""
+  },
+  "yourerie.com": {
+   "ok": true,
+   "got": 10,
+   "new": 10,
+   "kept": 149,
+   "err": ""
+  },
+  "lebtown.com": {
+   "ok": true,
+   "got": 40,
+   "new": 9,
+   "kept": 76,
+   "err": ""
+  },
+  "wtaj.com": {
+   "ok": true,
+   "got": 18,
+   "new": 10,
+   "kept": 172,
+   "err": ""
+  },
+  "observer-reporter.com": {
+   "ok": true,
+   "got": 6,
+   "new": 6,
+   "kept": 163,
+   "err": ""
+  },
+  "penncapital-star.com#op": {
+   "ok": true,
+   "got": 100,
+   "new": 78,
+   "kept": 22,
+   "err": ""
+  },
+  "lancasteronline.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 79,
+   "err": "HTTP 429"
+  },
+  "northcentralpa.com": {
+   "ok": true,
+   "got": 50,
+   "new": 14,
+   "kept": 95,
+   "err": ""
+  },
+  "wfmz.com": {
+   "ok": true,
+   "got": 50,
+   "new": 16,
+   "kept": 199,
+   "err": ""
+  },
+  "tiogapublishing.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "susqcoindy.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "sharonherald.com": {
+   "ok": true,
+   "got": 50,
+   "new": 12,
+   "kept": 70,
+   "err": ""
+  },
+  "cumberlink.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "ncnewsonline.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 10,
+   "err": "HTTP 429"
+  },
+  "thedailyreview.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 6,
+   "err": "HTTP 429"
+  },
+  "dailyitem.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 112,
+   "err": "HTTP 429"
+  },
+  "thecourierexpress.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 48,
+   "err": "HTTP 429"
+  },
+  "thederrick.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "tribdem.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 196,
+   "err": "HTTP 429"
+  },
+  "indianagazette.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 152,
+   "err": "HTTP 429"
+  },
+  "huntingdondailynews.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 3,
+   "err": "HTTP 429"
+  },
+  "meadvilletribune.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 39,
+   "err": "HTTP 429"
+  },
+  "gettysburgtimes.com": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "lancasteronline.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "dailyitem.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 99,
+   "err": "HTTP 429"
+  },
+  "thedailyreview.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "sharonherald.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "cumberlink.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 2,
+   "err": "HTTP 429"
+  },
+  "meadvilletribune.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "tiogapublishing.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "ncnewsonline.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "thecourierexpress.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  },
+  "indianagazette.com#op": {
+   "ok": true,
+   "got": 50,
+   "new": 9,
+   "kept": 107,
+   "err": ""
+  },
+  "gettysburgtimes.com#op": {
+   "ok": false,
+   "got": 0,
+   "new": 0,
+   "kept": 0,
+   "err": "HTTP 429"
+  }
+ }
+}
